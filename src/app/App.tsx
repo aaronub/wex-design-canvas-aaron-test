@@ -39,7 +39,7 @@ export default function App() {
             WEX Components Demo
           </h1>
           <p className="text-gray-600 dark:text-gray-400">
-            Buttons and Input Components
+            Buttons & Input Components
           </p>
         </div>
 
